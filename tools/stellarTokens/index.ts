@@ -2,7 +2,7 @@ import axios from "axios";
 import * as fs from "fs";
 import { _stellarTokensPath } from "../coingeckoTokens/constants";
 import type { Json } from "../coingeckoTokens/types";
-import { MANUAL_STELLAR_TOKENS } from "./constants";
+import { ETHERFUSE_STELLAR_TOKENS, MANUAL_STELLAR_TOKENS } from "./constants";
 
 export default async function fetchStellarTokensAndWriteToFile() {
 	// Get Stellar tokens
@@ -143,6 +143,7 @@ export async function fetchStellarTokens() {
 		...soroSwapTokenFormatted,
 		...stellarExpertTokenFormatted,
 		...lobstrTokenFormatted,
+		...ETHERFUSE_STELLAR_TOKENS,
 	];
 
 	// Remove duplicates based on issuer and symbol combination

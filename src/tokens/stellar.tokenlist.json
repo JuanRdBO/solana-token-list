@@ -18,14 +18,61 @@
 		{
 			"symbol": "CETES",
 			"address": "CAL6ER2TI6CTRAY6BFXWNWA7WTYXUXTQCHUBCIBU5O6KM3HJFG6Z6VXV",
-			"logoURI": "https://stablebonds.s3.us-west-2.amazonaws.com/stablebond/spl-cetes.png",
+			"logoURI": "https://api.etherfuse.com/images/token/cetes/image.png",
 			"domain": "etherfuse.com",
 			"name": "Etherfuse CETES",
 			"decimals": 7,
 			"issuer": "GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC",
 			"org": "Etherfuse",
-			"icon": "https://stablebonds.s3.us-west-2.amazonaws.com/stablebond/spl-cetes.png",
-			"coingeckoId": "etherfuse-cetes"
+			"icon": "https://api.etherfuse.com/images/token/cetes/image.png",
+			"coingeckoId": "cetes"
+		},
+		{
+			"symbol": "EUROB",
+			"address": "CCHXOH2JGL6KBO5VOHR6WD4ZQXI6CFMJ5F65XVSZ6P47Y7KVZSQIPN6J",
+			"logoURI": "https://api.etherfuse.com/images/token/eurob/image.png",
+			"domain": "etherfuse.com",
+			"name": "Etherfuse EUROB",
+			"decimals": 7,
+			"issuer": "GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC",
+			"org": "Etherfuse",
+			"icon": "https://api.etherfuse.com/images/token/eurob/image.png",
+			"coingeckoId": "etherfuse-eurob"
+		},
+		{
+			"symbol": "GILTS",
+			"address": "CCQNEBGX5RJQGNLQ25C67DZLOSNM4NFQBANUS3ASALF2X552BSIQ6XCE",
+			"logoURI": "https://api.etherfuse.com/images/token/gilts/image.png",
+			"domain": "etherfuse.com",
+			"name": "Etherfuse GILTS",
+			"decimals": 7,
+			"issuer": "GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC",
+			"org": "Etherfuse",
+			"icon": "https://api.etherfuse.com/images/token/gilts/image.png",
+			"coingeckoId": "etherfuse-gilts"
+		},
+		{
+			"symbol": "MEXe",
+			"address": "CAONMA4XOTBWPTCFXJ5IPKDDXT44KFQJYAM3XYZ3FY2ZGMNW56U25NO4",
+			"logoURI": "https://api.etherfuse.com/images/token/mexe/image.png",
+			"domain": "etherfuse.com",
+			"name": "Etherfuse MEXe",
+			"decimals": 7,
+			"issuer": "GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC",
+			"org": "Etherfuse",
+			"icon": "https://api.etherfuse.com/images/token/mexe/image.png"
+		},
+		{
+			"symbol": "TESOURO",
+			"address": "CD6M4R2322BYCY2LNWM74PEBQAQ63SA3DUJLI3L4225U4ZVCLMSCBCIS",
+			"logoURI": "https://api.etherfuse.com/images/token/tesouro/image.png",
+			"domain": "etherfuse.com",
+			"name": "Etherfuse TESOURO",
+			"decimals": 7,
+			"issuer": "GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC",
+			"org": "Etherfuse",
+			"icon": "https://api.etherfuse.com/images/token/tesouro/image.png",
+			"coingeckoId": "etherfuse-tesouro"
 		},
 		{
 			"symbol": "BTC",
@@ -151,14 +198,14 @@
 		{
 			"symbol": "USTRY",
 			"address": "CBLV4ATSIWU67CFSQU2NVRKINQIKUZ2ODSZBUJTJ43VJVRSBTZYOPNUR",
-			"logoURI": "https://stablebonds.s3.us-west-2.amazonaws.com/stablebond/spl-ustry.png",
+			"logoURI": "https://api.etherfuse.com/images/token/ustry/image.png",
 			"domain": "etherfuse.com",
 			"name": "Etherfuse USTRY",
 			"decimals": 7,
 			"issuer": "GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC",
 			"org": "Etherfuse",
-			"icon": "https://stablebonds.s3.us-west-2.amazonaws.com/stablebond/spl-ustry.png",
-			"coingeckoId": "etherfuse-ustry"
+			"icon": "https://api.etherfuse.com/images/token/ustry/image.png",
+			"coingeckoId": "etherfuse-ustry-2"
 		},
 		{
 			"symbol": "EURx",
